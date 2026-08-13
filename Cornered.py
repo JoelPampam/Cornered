@@ -34,7 +34,7 @@ FONT_MED = pygame.font.SysFont("consolas", 15, bold=True)
 FONT_SMALL = pygame.font.SysFont("consolas", 11)
 
 NUM_RED = 80
-NUM_BLUE = 1
+NUM_BLUE = 20
 
 RED_CORE = (255, 90, 90)
 RED_GLOW = (255, 60, 60)
